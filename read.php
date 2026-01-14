@@ -15,7 +15,7 @@ $contact = $bdd->query('select * from contacts');
     $email = $contact['email'];
     $address = $contact['adresse'];
     var_dump("id: $id, nom: $name, email: $email, adresse: $address");
-    */
+    lha*/
     
 ?>
 <!DOCTYPE html>
